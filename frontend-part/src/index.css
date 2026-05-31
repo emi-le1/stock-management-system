@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Ensure app looks good even if Tailwind is not fully enabled yet */
+html, body {
+  height: 100%;
+}
+
